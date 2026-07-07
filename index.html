@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Rain Blog</title>
+    <meta name="description" content="A technical learning blog about Linux, embedded systems, and software engineering notes.">
+    <link rel="stylesheet" href="assets/styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav" aria-label="Primary navigation">
+        <a class="brand" href="index.html">Rain Blog</a>
+        <div class="nav-links">
+          <a href="#posts">Posts</a>
+          <a href="https://github.com/rainz27/rain_blog">GitHub</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="home-title">
+        <div>
+          <p class="eyebrow">Linux and systems learning notes</p>
+          <h1 id="home-title">Rain Blog</h1>
+          <p class="hero-copy">
+            A focused place for documenting hands-on learning in Linux, embedded systems, drivers,
+            and the small implementation details that make concepts click.
+          </p>
+          <div class="hero-actions">
+            <a class="button" href="posts/my-first-character-device-in-linux.html">Read latest post</a>
+            <a class="button secondary" href="#posts">Browse posts</a>
+          </div>
+        </div>
+
+        <aside class="kernel-map" aria-label="Character device access path">
+          <p class="map-title">Latest topic map</p>
+          <div class="flow">
+            <div class="flow-step">
+              <span class="badge">1</span>
+              <div>
+                <strong>User space call</strong>
+                <span>open, read, write, ioctl, close</span>
+              </div>
+            </div>
+            <span class="connector" aria-hidden="true"></span>
+            <div class="flow-step">
+              <span class="badge">2</span>
+              <div>
+                <strong>Virtual file system</strong>
+                <span>dispatches requests through file objects</span>
+              </div>
+            </div>
+            <span class="connector" aria-hidden="true"></span>
+            <div class="flow-step">
+              <span class="badge">3</span>
+              <div>
+                <strong>Driver callbacks</strong>
+                <span>implemented through cdev and file_operations</span>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <section class="section" id="posts" aria-labelledby="posts-title">
+        <h2 class="section-title" id="posts-title">Posts</h2>
+        <div class="post-list">
+          <a class="post-card" href="posts/my-first-character-device-in-linux.html">
+            <div class="post-meta">
+              <time datetime="2026-07-06">July 6, 2026</time>
+              <span class="tag">Linux</span>
+              <span class="tag">Driver</span>
+            </div>
+            <h3>My First Character Device in Linux</h3>
+            <p>
+              A beginner-friendly walkthrough of character device architecture, cdev,
+              file_operations, device nodes, and user/kernel data transfer.
+            </p>
+            <span class="read-more">Read article</span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <span>Rain Blog</span>
+        <span>Built for GitHub Pages</span>
+      </div>
+    </footer>
+  </body>
+</html>
